@@ -1,0 +1,12 @@
+@"
+build/
+**/build/
+.cache/
+*.o
+*.obj
+*.elf
+*.map
+*.hex
+*.bin
+*.uf2
+"@ | Out-File -Encoding utf8 .gitignore

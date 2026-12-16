@@ -91,6 +91,22 @@
             low-power-enable;
         };
     };
+
+    i2c21_default: i2c21_default {
+        group1 {
+            psels = <NRF_PSEL(TWIM_SCL, 1, 11)>,
+                    <NRF_PSEL(TWIM_SDA, 1, 12)>;
+            bias-pull-up;
+        };
+    };
+    i2c21_sleep: i2c21_sleep {
+        group1 {
+            psels = <NRF_PSEL(TWIM_SCL, 1, 11)>,
+                    <NRF_PSEL(TWIM_SDA, 1, 12)>;
+            low-power-enable;
+            bias-pull-up;
+        };
+    };
 };
 
 &uart20 {
@@ -109,6 +125,24 @@
     pinctrl-1 = <&spi00_sleep>;
     pinctrl-names = "default", "sleep";
     cs-gpios = <&gpio2 5 GPIO_ACTIVE_LOW>;
+};
+
+&gpio1 { status = "okay"; };
+
+&i2c21 {
+    status = "okay";
+    compatible = "nordic,nrf-twim";
+    clock-frequency = <I2C_BITRATE_STANDARD>;   /* 100k */
+    pinctrl-0 = <&i2c21_default>;
+    pinctrl-1 = <&i2c21_sleep>;
+    pinctrl-names = "default", "sleep";
+
+    cw6308: cw6308@0d {
+        compatible = "i2c-device";
+        reg = <0x0d>;          /* 7-bit 地址 */
+        label = "CW6308";
+        status = "okay";
+    };
 };
 
 &uicr {

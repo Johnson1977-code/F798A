@@ -14,7 +14,8 @@
 
 
 #include <zephyr/logging/log.h>
-LOG_MODULE_REGISTER(ssd135x, CONFIG_DISPLAY_LOG_LEVEL);
+//LOG_MODULE_REGISTER(ssd135x, CONFIG_DISPLAY_LOG_LEVEL);
+LOG_MODULE_REGISTER(nus_main, CONFIG_LOG_DEFAULT_LEVEL);
 
 #include "src/resources/img_96128_header.h"
 
@@ -481,13 +482,29 @@ static void img_switch_work(struct k_work *work)
     printk("img_index:%d\n", img_index);
 }
 
-static void disp_bt_data(char* data, uint16_t len)
+static lv_obj_t *label;   /* 提到文件作用域，只创建一次 */
+static lv_obj_t *label;
+static char bt_text[128];
+
+static void disp_bt_data(char *data, uint16_t len)
 {
-    label = lv_label_create(lv_screen_active());
-    lv_label_set_text(label,(char *)data);
-    lv_obj_set_style_text_color(label, lv_color_hex(0x00FF00), 0); 
-    lv_obj_set_style_text_font(label, &lv_font_montserrat_8, 0);
-    lv_obj_align(label, LV_ALIGN_TOP_MID, 0, 0);
+    if (label == NULL) {
+        label = lv_label_create(lv_screen_active());
+        lv_obj_set_style_text_color(label, lv_color_hex(0x00FF00), 0);
+        lv_obj_set_style_text_font(label, &lv_font_montserrat_14, 0);
+        lv_obj_align(label, LV_ALIGN_RIGHT_MID, 0, 0);
+        lv_obj_set_width(label, 88);
+        lv_label_set_long_mode(label, LV_LABEL_LONG_WRAP);
+    }
+
+    if (len >= sizeof(bt_text)) {
+        len = sizeof(bt_text) - 1;
+    }
+
+    memcpy(bt_text, data, len);
+    bt_text[len] = '\0';   /* 关键：手动加结束符 */
+
+    lv_label_set_text(label, bt_text);
 }
 
 static K_WORK_DEFINE(img_switch_work_item, img_switch_work);
@@ -510,6 +527,100 @@ static void bt_ready(int err)
     printk("adv_start ret=%d\n", r);
 }
 
+/* ---------- I2C start ---------- */
+#include <zephyr/kernel.h>
+#include <zephyr/drivers/i2c.h>
+#include <zephyr/sys/printk.h>
+
+/* ---- CW6308 寄存器 ---- */
+#define CW6308_REG_VBUS_VOLT   0x01
+#define CW6308_REG_CHG_CUR1    0x04
+#define CW6308_REG_VERSION     0x00
+
+/* CHG_EN = bit6, EN_HIZ = bit7 */
+#define CW6308_CHG_EN          BIT(6)
+#define CW6308_EN_HIZ          BIT(7)
+
+/*
+ * 充电电流编码：REG0x04
+ * 60mA / 2mA_per_step = 30 = 0x1E
+ * !! 以你 datasheet 的 CHG_CUR1 表为准，若 step=4mA 则改为 15 (0x0F)
+ */
+#define CHG_CURRENT_CODE_60MA  0x1E
+
+static const struct i2c_dt_spec cw6308 = I2C_DT_SPEC_GET(DT_NODELABEL(cw6308));
+
+static int cw6308_write_reg(uint8_t reg, uint8_t val)
+{
+    uint8_t buf[2] = { reg, val };
+    return i2c_write_dt(&cw6308, buf, sizeof(buf));
+}
+
+static int cw6308_read_reg(uint8_t reg, uint8_t *val)
+{
+    return i2c_write_read_dt(&cw6308, &reg, 1, val, 1);
+}
+
+static int cw6308_init(void)
+{
+    int ret;
+    uint8_t v;
+
+    if (!device_is_ready(cw6308.bus)) {
+        printk("I2C bus not ready\n");
+        return -ENODEV;
+    }
+
+    /* 1) 读版本号，确认通信 */
+    ret = cw6308_read_reg(CW6308_REG_VERSION, &v);
+    if (ret) {
+        printk("CW6308 read VERSION fail: %d\n", ret);
+        return ret;
+    }
+    printk("CW6308 VERSION=0x%02X\n", v);
+
+    /* 2) 设置充电电流 60mA -> REG 0x04 */
+    ret = cw6308_write_reg(CW6308_REG_CHG_CUR1, CHG_CURRENT_CODE_60MA);
+    if (ret) {
+        printk("set charge current fail: %d\n", ret);
+        return ret;
+    }
+
+    /* 3) 使能充电：CHG_EN=1, EN_HIZ=0  -> REG 0x01 */
+    ret = cw6308_read_reg(CW6308_REG_VBUS_VOLT, &v);
+    if (ret) {
+        printk("read REG0x01 fail: %d\n", ret);
+        return ret;
+    }
+    v |= CW6308_CHG_EN;      /* 开充电 */
+    v &= ~CW6308_EN_HIZ;     /* 关 Hi-Z */
+    ret = cw6308_write_reg(CW6308_REG_VBUS_VOLT, v);
+    if (ret) {
+        printk("enable charger fail: %d\n", ret);
+        return ret;
+    }
+
+    /* 回读确认 */
+    cw6308_read_reg(CW6308_REG_CHG_CUR1, &v);
+    printk("CW6308 init OK, CHG_CUR1=0x%02X (60mA)\n", v);
+    return 0;
+}
+static void i2c_scan(const struct device *dev)
+{
+    uint8_t dummy;
+
+    printk("Scanning I2C bus...\n");
+
+    for (uint8_t addr = 0x01; addr < 0x78; addr++) {
+        int ret = i2c_read(dev, &dummy, 1, addr);
+        if (ret == 0) {
+            printk("ACK at 0x%02X\n", addr);
+        }
+    }
+
+    printk("Scan done\n");
+}
+/* ---------- I2C end ---------- */   
 int main(void)
 {
 	int err;
@@ -534,6 +645,14 @@ int main(void)
 		return err;
 	}
 */
+
+
+    if (cw6308_init() != 0) {
+        printk("CW6308 init failed\n");
+    }
+
+    //i2c_scan(&cw6308.bus);
+
     k_work_init(&adv_work, adv_work_handler);
 
     spi_dev = DEVICE_DT_GET(DT_NODELABEL(spi00));
@@ -607,9 +726,6 @@ int main(void)
     k_timer_start(&img_timer, K_SECONDS(3), K_SECONDS(3));  // 每 3 秒触发
     //k_timer_start(&img_timer, K_MSEC(10), K_MSEC(10));  // 每 300 毫秒触发
 #endif
-
-    //fill_color(COLOR_RED);   // 上电先显示红色
-    //k_timer_start(&color_timer, K_SECONDS(1), K_SECONDS(1));
 
     while (1) {
         lv_timer_handler();
