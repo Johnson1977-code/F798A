@@ -1614,6 +1614,7 @@ nordic_expansion_spi: &spi22 {
         group1 {
             psels = <((((((2) * 32U) + (1)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>,
                     <((((((2) * 32U) + (2)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>,
+
                     <((((((2) * 32U) + (3)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>;
         };
     };
@@ -1622,6 +1623,7 @@ nordic_expansion_spi: &spi22 {
         group1 {
             psels = <((((((2) * 32U) + (1)) & 0x1FFU) << 0U) | ((4U & 0xFFU) << 24U))>,
                     <((((((2) * 32U) + (2)) & 0x1FFU) << 0U) | ((5U & 0xFFU) << 24U))>,
+
                     <((((((2) * 32U) + (3)) & 0x1FFU) << 0U) | ((6U & 0xFFU) << 24U))>;
             low-power-enable;
         };

@@ -1,135 +1,333 @@
-2026-11-25T12:47:31.487Z west build --build-dir c:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build c:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus
-2026-11-25T12:47:32.456Z [0/5] Performing build step for 'peripheral_nus'
-2026-11-25T12:47:33.230Z [0/1] Re-running CMake...
-2026-11-25T12:47:33.347Z -- Application: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus
-2026-11-25T12:47:33.347Z -- CMake version: 4.2.1
-2026-11-25T12:47:33.562Z -- Cache files will be written to: C:/ncs/F798-ssd1357/zephyr/.cache
-2026-11-25T12:47:33.679Z -- Zephyr version: 4.3.99 (C:/ncs/F798-ssd1357/zephyr)
-2026-11-25T12:47:33.841Z -- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
-2026-11-25T12:47:36.385Z -- Board: nrf54l15dk, qualifiers: nrf54l15/cpuapp
-2026-11-25T12:47:40.452Z -- Found host-tools: zephyr 0.17.0 (C:/ncs/toolchains/936afb6332/opt/zephyr-sdk)
-2026-11-25T12:47:40.490Z -- Found toolchain: zephyr 0.17.0 (C:/ncs/toolchains/936afb6332/opt/zephyr-sdk)
-2026-11-25T12:47:40.573Z -- Found BOARD.dts: C:/ncs/F798-ssd1357/zephyr/boards/nordic/nrf54l15dk/nrf54l15dk_nrf54l15_cpuapp.dts
-2026-11-25T12:47:40.574Z -- Found devicetree overlay: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/app.overlay
-2026-11-25T12:48:17.792Z -- Generated zephyr.dts: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/zephyr.dts
-2026-11-25T12:48:17.792Z -- Generated pickled edt: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/edt.pickle
-2026-11-25T12:48:18.236Z -- Generated devicetree_generated.h: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/include/generated/zephyr/devicetree_generated.h
-2026-11-25T12:49:09.709Z Parsing C:/ncs/F798-ssd1357/zephyr/Kconfig
-2026-11-25T12:49:09.709Z Loaded configuration 'C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/.config'
-2026-11-25T12:49:09.709Z Merged configuration 'C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/.config.sysbuild'
-2026-11-25T12:49:09.709Z No change to configuration in 'C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/.config'
-2026-11-25T12:49:09.710Z No change to Kconfig header in 'C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/include/generated/zephyr/autoconf.h'
-2026-11-25T12:49:17.539Z -- Found gen_kobject_list: C:/ncs/F798-ssd1357/zephyr/scripts/build/gen_kobject_list.py
-2026-11-25T12:49:17.831Z -- Configuring done (104.6s)
-2026-11-25T12:49:20.136Z -- Generating done (1.4s)
-2026-11-25T12:49:20.136Z -- Build files have been written to: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus
-2026-11-25T12:49:20.137Z [1/297] Generating ../../zephyr/include/generated/zephyr_commit.h
-2026-11-25T12:49:20.137Z [2/297] Generating ../../zephyr/include/generated/ncs_version.h
-2026-11-25T12:49:20.661Z [3/297] Generating include/generated/zephyr/version.h
-2026-11-25T12:49:20.661Z -- Zephyr version: 4.3.99 (C:/ncs/F798-ssd1357/zephyr), build: ncs-v3.3.1
-2026-11-25T12:50:27.969Z [4/297] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
-2026-11-25T12:50:29.519Z [5/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/bignum.c.obj
-2026-11-25T12:50:29.531Z [6/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/asn1write.c.obj
-2026-11-25T12:50:29.543Z [7/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/aes/cracen_aes_cbc.c.obj
-2026-11-25T12:50:29.554Z [8/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/ecc/cracen_ecc_keygen.c.obj
-2026-11-25T12:50:29.565Z [9/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/asn1parse.c.obj
-2026-11-25T12:50:29.578Z [10/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/base64.c.obj
-2026-11-25T12:50:29.588Z [11/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/nist_kw.c.obj
-2026-11-25T12:50:29.601Z [12/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/padlock.c.obj
-2026-11-25T12:50:29.612Z [13/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/aes/cracen_aes_ecb.c.obj
-2026-11-25T12:50:29.628Z [14/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa.c.obj
-2026-11-25T12:50:29.637Z [15/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_cipher.c.obj
-2026-11-25T12:50:29.647Z [16/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/hmac.c.obj
-2026-11-25T12:50:29.691Z [17/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/version.c.obj
-2026-11-25T12:50:29.691Z [18/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/common/src/cracen/prng_pool.c.obj
-2026-11-25T12:50:29.691Z [19/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/sha3.c.obj
-2026-11-25T12:50:29.691Z [20/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/ecc/cracen_ecc_key_management.c.obj
-2026-11-25T12:50:29.760Z [21/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/common/src/cracen/cracen_rndinrange.c.obj
-2026-11-25T12:50:29.760Z [22/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/constant_time.c.obj
-2026-11-25T12:50:29.760Z [23/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/bignum_core.c.obj
-2026-11-25T12:50:29.760Z [24/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/ecc/cracen_ecc_helpers.c.obj
-2026-11-25T12:50:29.778Z [25/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/hash.c.obj
-2026-11-25T12:50:29.778Z [26/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/common/src/cracen/common.c.obj
-2026-11-25T12:50:29.792Z [27/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/oid.c.obj
-2026-11-25T12:50:29.847Z [28/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/common/src/cracen/hardware/hardware.c.obj
-2026-11-25T12:50:30.513Z [29/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/mac/cracen_mac_cmac.c.obj
-2026-11-25T12:50:30.513Z [30/90] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/platform.c.obj
-2026-11-25T12:50:30.513Z [31/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pem.c.obj
-2026-11-25T12:50:30.514Z [32/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/pake/cracen_spake2p_key_management.c.obj
-2026-11-25T12:50:30.514Z [33/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_ikg.c.obj
-2026-11-25T12:50:30.514Z [34/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/pake/cracen_wpa3_key_management.c.obj
-2026-11-25T12:50:30.514Z [35/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/pake/cracen_srp_key_management.c.obj
-2026-11-25T12:50:30.514Z [36/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_key_management.c.obj
-2026-11-25T12:50:30.514Z [37/90] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/psa_crypto_storage.c.obj
-2026-11-25T12:50:30.514Z [38/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pkcs12.c.obj
-2026-11-25T12:50:30.514Z [39/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pkcs5.c.obj
-2026-11-25T12:50:30.514Z [40/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/rsa/cracen_rsa_key_management.c.obj
-2026-11-25T12:50:30.514Z [41/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_ctr_drbg.c.obj
-2026-11-25T12:50:30.678Z [42/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_mac.c.obj
-2026-11-25T12:50:30.678Z [43/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pkwrite.c.obj
-2026-11-25T12:50:30.678Z [44/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pk_wrap.c.obj
-2026-11-25T12:50:30.678Z [45/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/md.c.obj
-2026-11-25T12:50:30.678Z [46/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pkparse.c.obj
-2026-11-25T12:50:30.678Z [47/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pk.c.obj
-2026-11-25T12:50:30.678Z [48/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/dhm.c.obj
-2026-11-25T12:50:30.678Z [49/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/cipher.c.obj
-2026-11-25T12:50:30.742Z [50/90] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/psa_crypto_client.c.obj
-2026-11-25T12:50:30.742Z [51/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/cipher_wrap.c.obj
-2026-11-25T12:50:30.742Z [52/90] Linking C static library modules\nrf\subsys\nrf_security\src\libmbedcrypto_base.a
-2026-11-25T12:50:30.742Z [53/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/ecc/cracen_ecdsa.c.obj
-2026-11-25T12:50:30.742Z [54/90] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/bb7ed5c08560234a29d4049797bb4b8a/oberon-psa-crypto/library/psa_crypto_slot_management.c.obj
-2026-11-25T12:50:30.742Z [55/90] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_kmu.c.obj
-2026-11-25T12:50:30.935Z [56/90] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/nrf/subsys/nrf_security/src/psa_crypto_driver_wrappers.c.obj
-2026-11-25T12:50:30.979Z [57/90] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/platform_util.c.obj
-2026-11-25T12:50:31.010Z [58/90] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
-2026-11-25T12:50:31.105Z [59/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/psa_util.c.obj
-2026-11-25T12:50:31.107Z [60/90] Building C object CMakeFiles/app.dir/src/resources/img_88112_261123_youwe.c.obj
-2026-11-25T12:50:31.129Z [61/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/memory_buffer_alloc.c.obj
-2026-11-25T12:50:31.142Z [62/90] Building C object CMakeFiles/app.dir/src/resources/img_88112_261123_youwe2.c.obj
-2026-11-25T12:50:31.203Z [63/90] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/F798-ssd1357/nrf/lib/boot_banner/banner.c.obj
-2026-11-25T12:50:31.203Z [64/90] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_psa_crypto.c.obj
-2026-11-25T12:50:31.257Z [65/90] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/nrf/subsys/nrf_security/src/mbedtls_psa_platform.c.obj
-2026-11-25T12:50:31.257Z [66/90] Building C object CMakeFiles/app.dir/src/resources/img_88112_261123_tel.c.obj
-2026-11-25T12:50:31.279Z [67/90] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/entropy_poll.c.obj
-2026-11-25T12:50:31.283Z [68/90] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/mbedtls_heap.c.obj
-2026-11-25T12:50:31.319Z [69/90] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pk_ecc.c.obj
-2026-11-25T12:50:31.381Z [70/90] Linking C static library zephyr\drivers\entropy\libdrivers__entropy.a
-2026-11-25T12:50:31.438Z [71/90] Generating linker_zephyr_pre0.cmd
-2026-11-25T12:50:31.477Z [72/90] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj
-2026-11-25T12:50:31.539Z [73/90] Linking C static library modules\nrf\subsys\nrf_security\src\drivers\cracen\libcracen_psa_driver.a
-2026-11-25T12:50:31.553Z [74/90] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/psa_crypto_init.c.obj
-2026-11-25T12:50:31.663Z [75/90] Linking C static library modules\nrf\subsys\nrf_security\src\zephyr\libmbedtls_zephyr.a
-2026-11-25T12:50:31.722Z [76/90] Building C object CMakeFiles/app.dir/src/main.c.obj
-2026-11-25T12:50:31.722Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:[m[K In function '[01m[Kmain[m[K':
-2026-11-25T12:50:31.722Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:592:27:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Kindex_ds[m[K' [[01;35m[K-Wunused-variable[m[K]
-2026-11-25T12:50:31.722Z   592 |     uint32_t counter = 0, [01;35m[Kindex_ds[m[K = 0;
-2026-11-25T12:50:31.723Z       |                           [01;35m[K^~~~~~~~[m[K
-2026-11-25T12:50:31.723Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:592:14:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Kcounter[m[K' [[01;35m[K-Wunused-variable[m[K]
-2026-11-25T12:50:31.723Z   592 |     uint32_t [01;35m[Kcounter[m[K = 0, index_ds = 0;
-2026-11-25T12:50:31.723Z       |              [01;35m[K^~~~~~~[m[K
-2026-11-25T12:50:31.723Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:[m[K At top level:
-2026-11-25T12:50:31.723Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:465:13:[m[K [01;35m[Kwarning: [m[K'[01m[Kimg_pending[m[K' defined but not used [[01;35m[K-Wunused-variable[m[K]
-2026-11-25T12:50:31.723Z   465 | static bool [01;35m[Kimg_pending[m[K = false;
-2026-11-25T12:50:31.723Z       |             [01;35m[K^~~~~~~~~~~[m[K
-2026-11-25T12:50:31.869Z [77/90] Linking C static library app\libapp.a
-2026-11-25T12:50:31.872Z [78/90] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/gatt.c.obj
-2026-11-25T12:50:31.937Z [79/90] Linking C static library zephyr\kernel\libkernel.a
-2026-11-25T12:50:31.969Z [80/90] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/psa_crypto.c.obj
-2026-11-25T12:50:32.084Z [81/90] Linking C static library modules\nrf\subsys\nrf_security\src\core\nrf_oberon\libpsa_core.a
-2026-11-25T12:50:32.096Z [82/90] Linking C static library zephyr\subsys\bluetooth\host\libsubsys__bluetooth__host.a
-2026-11-25T12:50:32.207Z [83/90] Linking C static library modules\nrf\subsys\nrf_security\src\libmbedcrypto.a
-2026-11-25T12:50:32.565Z [84/90] Linking C static library zephyr\libzephyr.a
-2026-11-25T12:50:33.700Z [85/90] Linking C executable zephyr\zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
-2026-11-25T12:50:33.851Z [86/90] Generating linker.cmd
-2026-11-25T12:50:34.250Z [87/90] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
-2026-11-25T12:50:34.529Z [88/90] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
-2026-11-25T12:50:35.833Z [89/90] Linking C executable zephyr\zephyr.elf
-2026-11-25T12:50:35.833Z Memory region         Used Size  Region Size  %age Used
-2026-11-25T12:50:35.833Z            FLASH:      455416 B      1428 KB     31.14%
-2026-11-25T12:50:35.833Z              RAM:       80416 B       188 KB     41.77%
-2026-11-25T12:50:35.833Z         IDT_LIST:          0 GB        32 KB      0.00%
-2026-11-25T12:50:35.833Z Generating files from C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/zephyr.elf for board: nrf54l15dk/nrf54l15/cpuapp
-2026-11-25T12:50:35.889Z [2/5] No install step for 'peripheral_nus'
-2026-11-25T12:50:35.981Z [3/5] Completed 'peripheral_nus'
-2026-11-25T12:50:36.021Z [4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\ncs\F798-ssd1357\zephyr\samples\bluetooth\peripheral_nus\build\_sysbuild && C:\ncs\toolchains\936afb6332\opt\bin\cmake.exe -E true"
-2026-11-25T12:50:36.312Z [5/5] Generating ../merged.hex
+2026-12-15T03:02:19.618Z west build --build-dir c:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build c:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus
+2026-12-15T03:02:20.403Z [0/5] Performing build step for 'peripheral_nus'
+2026-12-15T03:02:20.855Z [0/1] Re-running CMake...
+2026-12-15T03:02:20.905Z -- Application: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus
+2026-12-15T03:02:20.905Z -- CMake version: 4.2.1
+2026-12-15T03:02:21.000Z -- Cache files will be written to: C:/ncs/F798-ssd1357/zephyr/.cache
+2026-12-15T03:02:21.018Z -- Zephyr version: 4.3.99 (C:/ncs/F798-ssd1357/zephyr)
+2026-12-15T03:02:21.156Z -- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+2026-12-15T03:02:22.938Z -- Board: nrf54l15dk, qualifiers: nrf54l15/cpuapp
+2026-12-15T03:02:24.643Z -- Found host-tools: zephyr 0.17.0 (C:/ncs/toolchains/936afb6332/opt/zephyr-sdk)
+2026-12-15T03:02:24.665Z -- Found toolchain: zephyr 0.17.0 (C:/ncs/toolchains/936afb6332/opt/zephyr-sdk)
+2026-12-15T03:02:24.719Z -- Found BOARD.dts: C:/ncs/F798-ssd1357/zephyr/boards/nordic/nrf54l15dk/nrf54l15dk_nrf54l15_cpuapp.dts
+2026-12-15T03:02:24.719Z -- Found devicetree overlay: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/app.overlay
+2026-12-15T03:02:25.853Z -- Generated zephyr.dts: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/zephyr.dts
+2026-12-15T03:02:25.853Z -- Generated pickled edt: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/edt.pickle
+2026-12-15T03:02:26.174Z -- Generated devicetree_generated.h: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/include/generated/zephyr/devicetree_generated.h
+2026-12-15T03:02:31.504Z Parsing C:/ncs/F798-ssd1357/zephyr/Kconfig
+2026-12-15T03:02:31.504Z Loaded configuration 'C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/.config'
+2026-12-15T03:02:31.504Z Merged configuration 'C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/.config.sysbuild'
+2026-12-15T03:02:31.504Z No change to configuration in 'C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/.config'
+2026-12-15T03:02:31.504Z No change to Kconfig header in 'C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/include/generated/zephyr/autoconf.h'
+2026-12-15T03:02:34.537Z -- Found gen_kobject_list: C:/ncs/F798-ssd1357/zephyr/scripts/build/gen_kobject_list.py
+2026-12-15T03:02:34.712Z -- Configuring done (13.8s)
+2026-12-15T03:02:36.833Z -- Generating done (1.4s)
+2026-12-15T03:02:36.833Z -- Build files have been written to: C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus
+2026-12-15T03:02:37.938Z [1/292] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+2026-12-15T03:02:38.491Z [2/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/bignum.c.obj
+2026-12-15T03:02:38.496Z [3/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/bignum_core.c.obj
+2026-12-15T03:02:38.535Z [4/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/version.c.obj
+2026-12-15T03:02:38.536Z [5/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/nist_kw.c.obj
+2026-12-15T03:02:38.543Z [6/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/padlock.c.obj
+2026-12-15T03:02:38.577Z [7/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/base64.c.obj
+2026-12-15T03:02:38.596Z [8/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/constant_time.c.obj
+2026-12-15T03:02:38.642Z [9/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/asn1parse.c.obj
+2026-12-15T03:02:38.662Z [10/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_mutexes.c.obj
+2026-12-15T03:02:38.663Z [11/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/asn1write.c.obj
+2026-12-15T03:02:38.710Z [12/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_events.c.obj
+2026-12-15T03:02:38.720Z [13/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/nrf_security_utils.dir/utils/nrf_security_core.c.obj
+2026-12-15T03:02:38.765Z [14/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/threading/threading_alt.c.obj
+2026-12-15T03:02:38.824Z [15/286] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+2026-12-15T03:02:38.846Z [16/286] Linking C static library modules\nrf\subsys\nrf_security\src\libnrf_security_utils.a
+2026-12-15T03:02:39.043Z [17/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto_base.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/oid.c.obj
+2026-12-15T03:02:39.054Z [18/286] Generating include/generated/zephyr/offsets.h
+2026-12-15T03:02:39.244Z [19/286] Linking C static library modules\nrf\subsys\nrf_security\src\libmbedcrypto_base.a
+2026-12-15T03:02:40.281Z [20/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/chachapoly.c.obj
+2026-12-15T03:02:40.335Z [21/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/cmmask.c.obj
+2026-12-15T03:02:40.366Z [22/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/cmac.c.obj
+2026-12-15T03:02:40.380Z [23/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/blkcipher.c.obj
+2026-12-15T03:02:40.406Z [24/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/cmdma.c.obj
+2026-12-15T03:02:40.418Z [25/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/mac.c.obj
+2026-12-15T03:02:40.442Z [26/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/common/src/cracen/cracen_rndinrange.c.obj
+2026-12-15T03:02:40.452Z [27/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/platform/baremetal/cmdma_hw.c.obj
+2026-12-15T03:02:40.469Z [28/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa.c.obj
+2026-12-15T03:02:40.481Z [29/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/platform/baremetal/interrupts.c.obj
+2026-12-15T03:02:40.492Z [30/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/aead.c.obj
+2026-12-15T03:02:40.503Z [31/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/silexpk/target/hw/ba414/cmddefs_modmath.c.obj
+2026-12-15T03:02:40.514Z [32/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/silexpk/target/hw/ba414/ec_curves.c.obj
+2026-12-15T03:02:40.526Z [33/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/silexpk/target/hw/ba414/cmddefs_ecc.c.obj
+2026-12-15T03:02:40.536Z [34/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/hash.c.obj
+2026-12-15T03:02:40.546Z [35/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/hmac.c.obj
+2026-12-15T03:02:40.556Z [36/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/sha3.c.obj
+2026-12-15T03:02:40.565Z [37/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/sxsymcrypt/src/trng.c.obj
+2026-12-15T03:02:40.593Z [38/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/silexpk/target/baremetal_ba414e_with_ik/pk_baremetal.c.obj
+2026-12-15T03:02:40.608Z [39/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/common/src/cracen/lib_kmu.c.obj
+2026-12-15T03:02:40.634Z [40/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/silexpk/target/hw/ba414/pkhardware_ba414e.c.obj
+2026-12-15T03:02:41.041Z [41/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/common/src/cracen/prng_pool.c.obj
+2026-12-15T03:02:41.054Z [42/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/common/src/cracen/common.c.obj
+2026-12-15T03:02:41.149Z [43/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/common/src/cracen/hardware/hardware.c.obj
+2026-12-15T03:02:41.239Z [44/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/ecc/cracen_ecc_keygen.c.obj
+2026-12-15T03:02:41.621Z [45/286] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/platform.c.obj
+2026-12-15T03:02:41.669Z [46/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/mac/cracen_mac_cmac.c.obj
+2026-12-15T03:02:41.680Z [47/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/ecc/cracen_ecc_key_management.c.obj
+2026-12-15T03:02:41.776Z [48/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/aes/cracen_aes_ecb.c.obj
+2026-12-15T03:02:41.832Z [49/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/aes/cracen_aes_cbc.c.obj
+2026-12-15T03:02:41.863Z [50/286] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/psa_crypto_storage.c.obj
+2026-12-15T03:02:41.922Z [51/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_mac.c.obj
+2026-12-15T03:02:41.976Z [52/286] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/psa_crypto_client.c.obj
+2026-12-15T03:02:42.036Z [53/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/pake/cracen_srp_key_management.c.obj
+2026-12-15T03:02:42.046Z [54/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_cipher.c.obj
+2026-12-15T03:02:42.058Z [55/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/pake/cracen_spake2p_key_management.c.obj
+2026-12-15T03:02:42.068Z [56/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_ikg.c.obj
+2026-12-15T03:02:42.140Z [57/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_key_management.c.obj
+2026-12-15T03:02:42.162Z [58/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/pake/cracen_wpa3_key_management.c.obj
+2026-12-15T03:02:42.178Z [59/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/ecc/cracen_ecdsa.c.obj
+2026-12-15T03:02:42.206Z [60/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/rsa/cracen_rsa_key_management.c.obj
+2026-12-15T03:02:42.284Z [61/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pem.c.obj
+2026-12-15T03:02:42.375Z [62/286] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/platform_util.c.obj
+2026-12-15T03:02:42.452Z [63/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pkcs5.c.obj
+2026-12-15T03:02:42.463Z [64/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/internal/ecc/cracen_ecc_helpers.c.obj
+2026-12-15T03:02:42.475Z [65/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pkcs12.c.obj
+2026-12-15T03:02:42.610Z [66/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pkparse.c.obj
+2026-12-15T03:02:42.622Z [67/286] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+2026-12-15T03:02:42.658Z [68/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/dhm.c.obj
+2026-12-15T03:02:42.746Z [69/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pkwrite.c.obj
+2026-12-15T03:02:42.757Z [70/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/md.c.obj
+2026-12-15T03:02:42.781Z [71/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/cipher_wrap.c.obj
+2026-12-15T03:02:42.795Z [72/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_kmu.c.obj
+2026-12-15T03:02:42.806Z [73/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/cipher.c.obj
+2026-12-15T03:02:42.817Z [74/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pk.c.obj
+2026-12-15T03:02:42.828Z [75/286] Building C object modules/nrf/subsys/nrf_security/src/drivers/cracen/CMakeFiles/cracen_psa_driver.dir/cracenpsa/src/cracen_psa_ctr_drbg.c.obj
+2026-12-15T03:02:42.908Z [76/286] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/nrf/subsys/nrf_security/src/mbedtls_psa_platform.c.obj
+2026-12-15T03:02:42.960Z [77/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pk_wrap.c.obj
+2026-12-15T03:02:43.172Z [78/286] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/bb7ed5c08560234a29d4049797bb4b8a/oberon-psa-crypto/library/psa_crypto_slot_management.c.obj
+2026-12-15T03:02:43.199Z [79/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/memory_buffer_alloc.c.obj
+2026-12-15T03:02:43.377Z [80/286] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/nrf/subsys/nrf_security/src/psa_crypto_driver_wrappers.c.obj
+2026-12-15T03:02:43.568Z [81/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+2026-12-15T03:02:43.816Z [82/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+2026-12-15T03:02:43.829Z [83/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+2026-12-15T03:02:43.895Z [84/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+2026-12-15T03:02:43.917Z [85/286] Building C object modules/nrf/subsys/nrf_security/src/core/nrf_oberon/CMakeFiles/psa_core.dir/C_/ncs/F798-ssd1357/modules/crypto/oberon-psa-crypto/library/psa_crypto.c.obj
+2026-12-15T03:02:43.970Z [86/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+2026-12-15T03:02:44.036Z [87/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+2026-12-15T03:02:44.045Z [88/286] Linking C static library modules\nrf\subsys\nrf_security\src\drivers\cracen\libcracen_psa_driver.a
+2026-12-15T03:02:44.063Z [89/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+2026-12-15T03:02:44.074Z [90/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap_info.c.obj
+2026-12-15T03:02:44.100Z [91/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+2026-12-15T03:02:44.180Z [92/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+2026-12-15T03:02:44.285Z [93/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+2026-12-15T03:02:44.348Z [94/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+2026-12-15T03:02:44.376Z [95/286] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/mem_mgmt/mem_attr.c.obj
+2026-12-15T03:02:44.377Z [96/286] Linking C static library zephyr\arch\common\libisr_tables.a
+2026-12-15T03:02:44.397Z [97/286] Generating linker_zephyr_pre0.cmd
+2026-12-15T03:02:44.411Z [98/286] Linking C static library modules\nrf\subsys\nrf_security\src\core\nrf_oberon\libpsa_core.a
+2026-12-15T03:02:44.437Z [99/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+2026-12-15T03:02:44.556Z [100/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/psa_util.c.obj
+2026-12-15T03:02:44.593Z [101/286] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+2026-12-15T03:02:44.617Z [102/286] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/F798-ssd1357/nrf/subsys/partition_manager/flash_map_partition_manager.c.obj
+2026-12-15T03:02:44.628Z [103/286] Building C object modules/nrf/subsys/nrf_security/src/CMakeFiles/mbedcrypto.dir/C_/ncs/F798-ssd1357/modules/crypto/mbedtls/library/pk_ecc.c.obj
+2026-12-15T03:02:44.637Z [104/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj
+2026-12-15T03:02:44.646Z [105/286] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/F798-ssd1357/nrf/lib/boot_banner/banner.c.obj
+2026-12-15T03:02:44.658Z [106/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj
+2026-12-15T03:02:44.676Z [107/286] Building C object zephyr/CMakeFiles/zephyr.dir/drivers/mipi_dbi/mipi_dbi_spi.c.obj
+2026-12-15T03:02:44.686Z [108/286] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+2026-12-15T03:02:44.758Z [109/286] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+2026-12-15T03:02:44.778Z [110/286] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+2026-12-15T03:02:44.972Z [111/286] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+2026-12-15T03:02:44.991Z [112/286] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/F798-ssd1357/nrf/subsys/bluetooth/hci_vs_sdc.c.obj
+2026-12-15T03:02:45.066Z [113/286] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+2026-12-15T03:02:45.109Z [114/286] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/F798-ssd1357/nrf/subsys/bluetooth/host_extensions/host_extensions.c.obj
+2026-12-15T03:02:45.120Z [115/286] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+2026-12-15T03:02:45.274Z [116/286] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+2026-12-15T03:02:45.462Z [117/286] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/xip.c.obj
+2026-12-15T03:02:45.523Z [118/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+2026-12-15T03:02:45.769Z [119/286] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/tls.c.obj
+2026-12-15T03:02:45.812Z [120/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+2026-12-15T03:02:45.875Z [121/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+2026-12-15T03:02:45.957Z [122/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+2026-12-15T03:02:45.968Z [123/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+2026-12-15T03:02:46.007Z [124/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+2026-12-15T03:02:46.081Z [125/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+2026-12-15T03:02:46.099Z [126/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+2026-12-15T03:02:46.131Z [127/286] Building C object zephyr/arch/arch/arm/core/cortex_m/cmse/CMakeFiles/arch__arm__core__cortex_m__cmse.dir/arm_core_cmse.c.obj
+2026-12-15T03:02:46.175Z [128/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+2026-12-15T03:02:46.215Z [129/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+2026-12-15T03:02:46.229Z [130/286] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu_regions.c.obj
+2026-12-15T03:02:46.310Z [131/286] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+2026-12-15T03:02:46.441Z [132/286] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+2026-12-15T03:02:46.452Z [133/286] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_core_mpu.c.obj
+2026-12-15T03:02:46.513Z [134/286] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu.c.obj
+2026-12-15T03:02:46.524Z [135/286] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+2026-12-15T03:02:46.691Z [136/286] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+2026-12-15T03:02:46.712Z [137/286] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/getentropy.c.obj
+2026-12-15T03:02:46.774Z [138/286] Building C object zephyr/soc/soc/nrf54l15/CMakeFiles/soc__nordic.dir/validate_rram_partitions.c.obj
+2026-12-15T03:02:46.812Z [139/286] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+2026-12-15T03:02:46.822Z [140/286] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+2026-12-15T03:02:46.832Z [141/286] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+2026-12-15T03:02:46.975Z [142/286] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+2026-12-15T03:02:46.989Z [143/286] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+2026-12-15T03:02:47.002Z [144/286] Building C object zephyr/soc/soc/nrf54l15/CMakeFiles/soc__nordic.dir/nrf54l/soc.c.obj
+2026-12-15T03:02:47.017Z [145/286] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf_simple.c.obj
+2026-12-15T03:02:47.034Z [146/286] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf.c.obj
+2026-12-15T03:02:47.043Z [147/286] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/getopt_shim.c.obj
+2026-12-15T03:02:47.086Z [148/286] Building C object zephyr/soc/soc/nrf54l15/CMakeFiles/soc__nordic.dir/validate_binding_headers.c.obj
+2026-12-15T03:02:47.103Z [149/286] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+2026-12-15T03:02:47.187Z [150/286] Building C object zephyr/soc/soc/nrf54l15/CMakeFiles/soc__nordic.dir/common/reboot.c.obj
+2026-12-15T03:02:47.209Z [151/286] Building C object zephyr/soc/soc/nrf54l15/CMakeFiles/soc__nordic.dir/validate_base_addresses.c.obj
+2026-12-15T03:02:47.276Z [152/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/long_wq.c.obj
+2026-12-15T03:02:47.286Z [153/286] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/dummy.c.obj
+2026-12-15T03:02:47.345Z [154/286] Building C object zephyr/soc/soc/nrf54l15/CMakeFiles/soc__nordic.dir/validate_enabled_instances.c.obj
+2026-12-15T03:02:47.437Z [155/286] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_entropy_device.c.obj
+2026-12-15T03:02:47.522Z [156/286] Building C object zephyr/soc/soc/nrf54l15/CMakeFiles/soc__nordic.dir/common/gpiote_nrfx.c.obj
+2026-12-15T03:02:47.877Z [157/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/buf.c.obj
+2026-12-15T03:02:47.921Z [158/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/data.c.obj
+2026-12-15T03:02:48.028Z [159/286] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/bt_str.c.obj
+2026-12-15T03:02:48.212Z [160/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_common.c.obj
+2026-12-15T03:02:48.265Z [161/286] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+2026-12-15T03:02:48.284Z [162/286] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+2026-12-15T03:02:48.294Z [163/286] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_psa_crypto.c.obj
+2026-12-15T03:02:48.307Z [164/286] Building C object zephyr/subsys/bluetooth/services/nus/CMakeFiles/subsys__bluetooth__services__nus.dir/nus_inst.c.obj
+2026-12-15T03:02:48.327Z [165/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/adv.c.obj
+2026-12-15T03:02:48.565Z [166/286] Building C object zephyr/drivers/display/CMakeFiles/drivers__display.dir/display_ssd135x.c.obj
+2026-12-15T03:02:48.565Z [01m[KC:/ncs/F798-ssd1357/zephyr/drivers/display/display_ssd135x.c:343:1:[m[K [01;35m[Kwarning: [m[Kmulti-line comment [[01;35m[K-Wcomment[m[K]
+2026-12-15T03:02:48.565Z   343 | [01;35m[K/[m[K/ #define SSD135X_WORD_SIZE(inst)                                                                    \
+2026-12-15T03:02:48.565Z       | [01;35m[K^[m[K
+2026-12-15T03:02:48.605Z [167/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/l2cap.c.obj
+2026-12-15T03:02:48.638Z [168/286] Building C object zephyr/drivers/cache/CMakeFiles/drivers__cache.dir/cache_nrf.c.obj
+2026-12-15T03:02:49.038Z [169/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/id.c.obj
+2026-12-15T03:02:49.039Z [170/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/smp_null.c.obj
+2026-12-15T03:02:49.046Z [171/286] Building C object modules/nrf/lib/multithreading_lock/CMakeFiles/..__nrf__lib__multithreading_lock.dir/multithreading_lock.c.obj
+2026-12-15T03:02:49.074Z [172/286] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_nrf.c.obj
+2026-12-15T03:02:49.084Z [173/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/att.c.obj
+2026-12-15T03:02:49.105Z [174/286] Building C object zephyr/subsys/bluetooth/services/nus/CMakeFiles/subsys__bluetooth__services__nus.dir/nus.c.obj
+2026-12-15T03:02:49.117Z [175/286] Linking C static library modules\nrf\subsys\nrf_security\src\libmbedcrypto.a
+2026-12-15T03:02:49.128Z [176/286] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_nrf.c.obj
+2026-12-15T03:02:49.302Z [177/286] Building C object CMakeFiles/app.dir/src/main.c.obj
+2026-12-15T03:02:49.302Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:[m[K In function '[01m[Kmain[m[K':
+2026-12-15T03:02:49.302Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:606:27:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Kindex_ds[m[K' [[01;35m[K-Wunused-variable[m[K]
+2026-12-15T03:02:49.302Z   606 |     uint32_t counter = 0, [01;35m[Kindex_ds[m[K = 0;
+2026-12-15T03:02:49.302Z       |                           [01;35m[K^~~~~~~~[m[K
+2026-12-15T03:02:49.302Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:606:14:[m[K [01;35m[Kwarning: [m[Kunused variable '[01m[Kcounter[m[K' [[01;35m[K-Wunused-variable[m[K]
+2026-12-15T03:02:49.302Z   606 |     uint32_t [01;35m[Kcounter[m[K = 0, index_ds = 0;
+2026-12-15T03:02:49.302Z       |              [01;35m[K^~~~~~~[m[K
+2026-12-15T03:02:49.302Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:[m[K At top level:
+2026-12-15T03:02:49.302Z [01m[KC:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/src/main.c:465:13:[m[K [01;35m[Kwarning: [m[K'[01m[Kimg_pending[m[K' defined but not used [[01;35m[K-Wunused-variable[m[K]
+2026-12-15T03:02:49.302Z   465 | static bool [01;35m[Kimg_pending[m[K = false;
+2026-12-15T03:02:49.302Z       |             [01;35m[K^~~~~~~~~~~[m[K
+2026-12-15T03:02:49.312Z [178/286] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+2026-12-15T03:02:49.475Z [179/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/conn.c.obj
+2026-12-15T03:02:49.487Z [180/286] Building C object modules/nrf/subsys/bluetooth/controller/CMakeFiles/..__nrf__subsys__bluetooth__controller.dir/crypto.c.obj
+2026-12-15T03:02:49.537Z [181/286] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/nrf_grtc_timer.c.obj
+2026-12-15T03:02:49.640Z [182/286] Building C object zephyr/drivers/spi/CMakeFiles/drivers__spi.dir/spi_nrfx_spim.c.obj
+2026-12-15T03:02:49.667Z [183/286] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_nrfx.c.obj
+2026-12-15T03:02:49.752Z [184/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_core.c.obj
+2026-12-15T03:02:49.832Z [185/286] Building C object modules/nrf/subsys/mpsl/fem/CMakeFiles/..__nrf__subsys__mpsl__fem.dir/api_init/mpsl_fem_api_init.c.obj
+2026-12-15T03:02:49.842Z [186/286] Building C object modules/nrf/subsys/bluetooth/controller/CMakeFiles/..__nrf__subsys__bluetooth__controller.dir/hci_driver.c.obj
+2026-12-15T03:02:49.853Z [187/286] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/entropy_poll.c.obj
+2026-12-15T03:02:50.243Z [188/286] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/F798-ssd1357/modules/hal/nordic/nrfx/helpers/nrfx_flag32_allocator.c.obj
+2026-12-15T03:02:50.298Z [189/286] Building C object modules/nrf/subsys/bluetooth/controller/CMakeFiles/..__nrf__subsys__bluetooth__controller.dir/hci_internal.c.obj
+2026-12-15T03:02:50.298Z [190/286] Building C object zephyr/drivers/spi/CMakeFiles/drivers__spi.dir/spi_nrfx_common.c.obj
+2026-12-15T03:02:50.454Z [191/286] Building C object modules/nrf/subsys/bluetooth/controller/CMakeFiles/..__nrf__subsys__bluetooth__controller.dir/hci_internal_wrappers.c.obj
+2026-12-15T03:02:50.466Z [192/286] Building C object modules/nrf/subsys/mpsl/init/CMakeFiles/..__nrf__subsys__mpsl__init.dir/mpsl_init.c.obj
+2026-12-15T03:02:50.476Z [193/286] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/mbedtls_heap.c.obj
+2026-12-15T03:02:50.595Z [194/286] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/F798-ssd1357/modules/hal/nordic/nrfx/helpers/nrfx_ram_ctrl.c.obj
+2026-12-15T03:02:50.618Z [195/286] Building C object modules/nrf/subsys/mpsl/hwres/CMakeFiles/..__nrf__subsys__mpsl__hwres.dir/mpsl_hwres.c.obj
+2026-12-15T03:02:50.751Z [196/286] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/F798-ssd1357/modules/hal/nordic/nrfx/drivers/src/nrfx_grtc.c.obj
+2026-12-15T03:02:50.787Z [197/286] Building C object modules/nrf/drivers/mpsl/clock_control/CMakeFiles/..__nrf__drivers__mpsl__clock_control.dir/nrfx_clock_mpsl.c.obj
+2026-12-15T03:02:50.806Z [198/286] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/nrfx_glue.c.obj
+2026-12-15T03:02:50.815Z [199/286] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/F798-ssd1357/modules/hal/nordic/nrfx/drivers/src/nrfx_rramc.c.obj
+2026-12-15T03:02:50.975Z [200/286] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/gatt.c.obj
+2026-12-15T03:02:51.008Z [201/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_mem.c.obj
+2026-12-15T03:02:51.568Z [202/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+2026-12-15T03:02:51.607Z [203/286] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/F798-ssd1357/modules/hal/nordic/nrfx/drivers/src/nrfx_gpiote.c.obj
+2026-12-15T03:02:51.700Z [204/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl.c.obj
+2026-12-15T03:02:51.700Z [205/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+2026-12-15T03:02:51.711Z [206/286] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_nrfx_uarte.c.obj
+2026-12-15T03:02:51.790Z [207/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+2026-12-15T03:02:51.851Z [208/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_24bit.c.obj
+2026-12-15T03:02:51.967Z [209/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_32bit.c.obj
+2026-12-15T03:02:51.982Z [210/286] Building C object modules/nrf/subsys/nrf_security/src/zephyr/CMakeFiles/mbedtls_zephyr.dir/psa_crypto_init.c.obj
+2026-12-15T03:02:51.993Z [211/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+2026-12-15T03:02:52.049Z [212/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+2026-12-15T03:02:52.093Z [213/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+2026-12-15T03:02:52.229Z [214/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+2026-12-15T03:02:52.470Z [215/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj
+2026-12-15T03:02:52.686Z [216/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+2026-12-15T03:02:52.695Z [217/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/errno.c.obj
+2026-12-15T03:02:52.711Z [218/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+2026-12-15T03:02:52.745Z [219/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+2026-12-15T03:02:52.802Z [220/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+2026-12-15T03:02:52.869Z [221/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+2026-12-15T03:02:52.884Z [222/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+2026-12-15T03:02:53.005Z [223/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+2026-12-15T03:02:53.216Z [224/286] Linking C static library app\libapp.a
+2026-12-15T03:02:53.287Z [225/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display.c.obj
+2026-12-15T03:02:53.326Z [226/286] Linking C static library zephyr\arch\common\libarch__common.a
+2026-12-15T03:02:53.387Z [227/286] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/F798-ssd1357/modules/hal/nordic/nrfx/drivers/src/nrfx_spim.c.obj
+2026-12-15T03:02:53.462Z [228/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_mono.c.obj
+2026-12-15T03:02:53.504Z [229/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_8bit.c.obj
+2026-12-15T03:02:53.525Z [230/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+2026-12-15T03:02:53.534Z [231/286] Linking C static library zephyr\libzephyr.a
+2026-12-15T03:02:53.596Z [232/286] Linking C static library zephyr\arch\arch\arm\core\mpu\libarch__arm__core__mpu.a
+2026-12-15T03:02:53.596Z [233/286] Linking C static library zephyr\arch\arch\arm\core\libarch__arm__core.a
+2026-12-15T03:02:53.697Z [234/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+2026-12-15T03:02:53.714Z [235/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/events.c.obj
+2026-12-15T03:02:53.727Z [236/286] Linking C static library zephyr\lib\net_buf\liblib__net_buf.a
+2026-12-15T03:02:53.744Z [237/286] Linking C static library zephyr\arch\arch\arm\core\cortex_m\cmse\libarch__arm__core__cortex_m__cmse.a
+2026-12-15T03:02:53.752Z [238/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+2026-12-15T03:02:53.768Z [239/286] Linking C static library zephyr\arch\arch\arm\core\cortex_m\libarch__arm__core__cortex_m.a
+2026-12-15T03:02:53.828Z [240/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_display_16bit.c.obj
+2026-12-15T03:02:53.844Z [241/286] Linking C static library zephyr\soc\soc\nrf54l15\libsoc__nordic.a
+2026-12-15T03:02:53.865Z [242/286] Linking C static library zephyr\lib\libc\common\liblib__libc__common.a
+2026-12-15T03:02:53.882Z [243/286] Linking C static library zephyr\lib\posix\c_lib_ext\liblib__posix__c_lib_ext.a
+2026-12-15T03:02:53.897Z [244/286] Linking C static library zephyr\lib\libc\picolibc\liblib__libc__picolibc.a
+2026-12-15T03:02:54.007Z [245/286] Linking C static library zephyr\subsys\random\libsubsys__random.a
+2026-12-15T03:02:54.097Z [246/286] Linking C static library zephyr\drivers\display\libdrivers__display.a
+2026-12-15T03:02:54.097Z [247/286] Linking C static library zephyr\subsys\bluetooth\host\libsubsys__bluetooth__host.a
+2026-12-15T03:02:54.097Z [248/286] Linking C static library zephyr\drivers\cache\libdrivers__cache.a
+2026-12-15T03:02:54.097Z [249/286] Linking C static library zephyr\drivers\clock_control\libdrivers__clock_control.a
+2026-12-15T03:02:54.143Z [250/286] Linking C static library zephyr\drivers\console\libdrivers__console.a
+2026-12-15T03:02:54.166Z [251/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+2026-12-15T03:02:54.180Z [252/286] Linking C static library zephyr\subsys\bluetooth\common\libsubsys__bluetooth__common.a
+2026-12-15T03:02:54.194Z [253/286] Linking C static library zephyr\drivers\gpio\libdrivers__gpio.a
+2026-12-15T03:02:54.202Z [254/286] Linking C static library zephyr\subsys\bluetooth\services\nus\libsubsys__bluetooth__services__nus.a
+2026-12-15T03:02:54.226Z [255/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+2026-12-15T03:02:54.226Z [256/286] Linking C static library zephyr\drivers\serial\libdrivers__serial.a
+2026-12-15T03:02:54.226Z [257/286] Linking C static library zephyr\drivers\pinctrl\libdrivers__pinctrl.a
+2026-12-15T03:02:54.289Z [258/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/lvgl_zephyr_osal.c.obj
+2026-12-15T03:02:54.306Z [259/286] Linking C static library zephyr\drivers\entropy\libdrivers__entropy.a
+2026-12-15T03:02:54.333Z [260/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+2026-12-15T03:02:54.355Z [261/286] Linking C static library zephyr\drivers\spi\libdrivers__spi.a
+2026-12-15T03:02:54.380Z [262/286] Linking C static library modules\nrf\subsys\mpsl\init\lib..__nrf__subsys__mpsl__init.a
+2026-12-15T03:02:54.395Z [263/286] Linking C static library zephyr\drivers\timer\libdrivers__timer.a
+2026-12-15T03:02:54.401Z [264/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+2026-12-15T03:02:54.414Z [265/286] Linking C static library modules\nrf\lib\multithreading_lock\lib..__nrf__lib__multithreading_lock.a
+2026-12-15T03:02:54.425Z [266/286] Linking C static library modules\nrf\subsys\mpsl\fem\lib..__nrf__subsys__mpsl__fem.a
+2026-12-15T03:02:54.437Z [267/286] Linking C static library modules\nrf\drivers\mpsl\clock_control\lib..__nrf__drivers__mpsl__clock_control.a
+2026-12-15T03:02:54.445Z [268/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+2026-12-15T03:02:54.446Z [269/286] Linking C static library modules\nrf\subsys\nrf_security\src\zephyr\libmbedtls_zephyr.a
+2026-12-15T03:02:54.465Z [270/286] Linking C static library modules\nrf\subsys\mpsl\hwres\lib..__nrf__subsys__mpsl__hwres.a
+2026-12-15T03:02:54.469Z [271/286] Linking C static library modules\nrf\subsys\bluetooth\controller\lib..__nrf__subsys__bluetooth__controller.a
+2026-12-15T03:02:54.494Z [272/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+2026-12-15T03:02:54.510Z [273/286] Linking C static library modules\hal_nordic\modules\hal_nordic\nrfx\libnrfx.a
+2026-12-15T03:02:54.599Z [274/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+2026-12-15T03:02:54.601Z [275/286] Building C object modules/lvgl/CMakeFiles/modules__lvgl.dir/input/lvgl_common_input.c.obj
+2026-12-15T03:02:54.627Z [276/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+2026-12-15T03:02:54.635Z [277/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+2026-12-15T03:02:54.780Z [278/286] Building C object zephyr/kernel/CMakeFiles/kernel.dir/poll.c.obj
+2026-12-15T03:02:55.115Z [279/286] Linking C static library zephyr\kernel\libkernel.a
+2026-12-15T03:03:00.274Z [280/286] Linking C static library modules\lvgl\libmodules__lvgl.a
+2026-12-15T03:03:01.072Z [281/286] Linking C executable zephyr\zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+2026-12-15T03:03:01.326Z [282/286] Generating linker.cmd
+2026-12-15T03:03:01.986Z [283/286] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+2026-12-15T03:03:02.536Z [284/286] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+2026-12-15T03:03:04.633Z [285/286] Linking C executable zephyr\zephyr.elf
+2026-12-15T03:03:04.633Z Memory region         Used Size  Region Size  %age Used
+2026-12-15T03:03:04.633Z            FLASH:      455460 B      1428 KB     31.15%
+2026-12-15T03:03:04.633Z              RAM:       80416 B       188 KB     41.77%
+2026-12-15T03:03:04.633Z         IDT_LIST:          0 GB        32 KB      0.00%
+2026-12-15T03:03:04.633Z Generating files from C:/ncs/F798-ssd1357/zephyr/samples/bluetooth/peripheral_nus/build/peripheral_nus/zephyr/zephyr.elf for board: nrf54l15dk/nrf54l15/cpuapp
+2026-12-15T03:03:04.747Z [2/5] No install step for 'peripheral_nus'
+2026-12-15T03:03:04.887Z [3/5] Completed 'peripheral_nus'
+2026-12-15T03:03:04.968Z [4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\ncs\F798-ssd1357\zephyr\samples\bluetooth\peripheral_nus\build\_sysbuild && C:\ncs\toolchains\936afb6332\opt\bin\cmake.exe -E true"
+2026-12-15T03:03:05.473Z [5/5] Generating ../merged.hex

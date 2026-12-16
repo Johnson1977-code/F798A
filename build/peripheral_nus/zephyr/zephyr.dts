@@ -13,7 +13,7 @@
 
 		/* node '/pin-controller/uart20_default' defined in zephyr\boards\nordic\nrf54l15dk\nrf54l15dk_nrf54l_05_10_15-pinctrl.dtsi:7 */
 		uart20_default: uart20_default {
-			phandle = < 0x7 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:97 */
+			phandle = < 0x7 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:99 */
 
 			/* node '/pin-controller/uart20_default/group1' defined in zephyr\boards\nordic\nrf54l15dk\nrf54l15dk_nrf54l_05_10_15-pinctrl.dtsi:8 */
 			group1 {
@@ -31,7 +31,7 @@
 
 		/* node '/pin-controller/uart20_sleep' defined in zephyr\boards\nordic\nrf54l15dk\nrf54l15dk_nrf54l_05_10_15-pinctrl.dtsi:20 */
 		uart20_sleep: uart20_sleep {
-			phandle = < 0x8 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:98 */
+			phandle = < 0x8 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:100 */
 
 			/* node '/pin-controller/uart20_sleep/group1' defined in zephyr\boards\nordic\nrf54l15dk\nrf54l15dk_nrf54l_05_10_15-pinctrl.dtsi:21 */
 			group1 {
@@ -82,7 +82,7 @@
 
 		/* node '/pin-controller/spi00_default' defined in zephyr\boards\nordic\nrf54l15dk\nrf54l15dk_nrf54l_05_10_15-pinctrl.dtsi:58 */
 		spi00_default: spi00_default {
-			phandle = < 0x3 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:106 */
+			phandle = < 0x3 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:108 */
 
 			/* node '/pin-controller/spi00_default/group1' defined in zephyr\boards\nordic\nrf54l15dk\nrf54l15dk_nrf54l_05_10_15-pinctrl.dtsi:59 */
 			group1 {
@@ -94,14 +94,14 @@
 
 		/* node '/pin-controller/spi00_sleep' defined in zephyr\boards\nordic\nrf54l15dk\nrf54l15dk_nrf54l_05_10_15-pinctrl.dtsi:66 */
 		spi00_sleep: spi00_sleep {
-			phandle = < 0x4 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:107 */
+			phandle = < 0x4 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:109 */
 
 			/* node '/pin-controller/spi00_sleep/group1' defined in zephyr\boards\nordic\nrf54l15dk\nrf54l15dk_nrf54l_05_10_15-pinctrl.dtsi:67 */
 			group1 {
 				psels = < 0x4000041 >,
 				        < 0x5000042 >,
-				        < 0x6000043 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:86 */
-				low-power-enable;      /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:89 */
+				        < 0x6000043 >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:87 */
+				low-power-enable;      /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:91 */
 			};
 		};
 
@@ -241,7 +241,7 @@
 			ranges = < 0x0 0xffd000 0x1000 >; /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:89 */
 			#address-cells = < 0x1 >;         /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:90 */
 			#size-cells = < 0x1 >;            /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:91 */
-			nfct-pins-as-gpios;               /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:113 */
+			nfct-pins-as-gpios;               /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:115 */
 
 			/* node '/soc/uicr@ffd000/uicr@500' defined in zephyr\dts\vendor\nordic\nrf54l15_cpuapp_partition.dtsi:36 */
 			bl_storage: uicr@500 {
@@ -309,13 +309,13 @@
 				easydma-maxcnt-bits = < 0x10 >; /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:157 */
 				rx-delay-supported;             /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:158 */
 				rx-delay = < 0x1 >;             /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:159 */
-				status = "okay";                /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:104 */
-				compatible = "nordic,nrf-spim"; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:105 */
-				pinctrl-0 = < &spi00_default >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:106 */
-				pinctrl-1 = < &spi00_sleep >;   /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:107 */
+				status = "okay";                /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:106 */
+				compatible = "nordic,nrf-spim"; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:107 */
+				pinctrl-0 = < &spi00_default >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:108 */
+				pinctrl-1 = < &spi00_sleep >;   /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:109 */
 				pinctrl-names = "default",
-				                "sleep";        /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:108 */
-				cs-gpios = < &gpio2 0x5 0x1 >;  /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:109 */
+				                "sleep";        /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:110 */
+				cs-gpios = < &gpio2 0x5 0x1 >;  /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:111 */
 				phandle = < 0x16 >;             /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:13 */
 
 				/* node '/soc/peripheral@50000000/spi@4a000/mx25r6435f@0' defined in zephyr\boards\nordic\nrf54l15dk\nrf54l_05_10_15_cpuapp_common.dtsi:121 */
@@ -388,7 +388,7 @@
 				ngpios = < 0xb >;               /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:197 */
 				port = < 0x2 >;                 /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:199 */
 				status = "okay";                /* in zephyr\boards\nordic\nrf54l15dk\nrf54l_05_10_15_cpuapp_common.dtsi:77 */
-				phandle = < 0x5 >;              /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:109 */
+				phandle = < 0x5 >;              /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:111 */
 			};
 
 			/* node '/soc/peripheral@50000000/timer@55000' defined in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:202 */
@@ -546,12 +546,12 @@
 				interrupts = < 0xc6 0x1 >;       /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:343 */
 				endtx-stoptx-supported;          /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:345 */
 				frame-timeout-supported;         /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:346 */
-				status = "okay";                 /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:95 */
-				current-speed = < 0x1c200 >;     /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:96 */
-				pinctrl-0 = < &uart20_default >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:97 */
-				pinctrl-1 = < &uart20_sleep >;   /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:98 */
+				status = "okay";                 /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:97 */
+				current-speed = < 0x1c200 >;     /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:98 */
+				pinctrl-0 = < &uart20_default >; /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:99 */
+				pinctrl-1 = < &uart20_sleep >;   /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:100 */
 				pinctrl-names = "default",
-				                "sleep";         /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:99 */
+				                "sleep";         /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:101 */
 			};
 
 			/* node '/soc/peripheral@50000000/i2c@c7000' defined in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:349 */
@@ -762,7 +762,7 @@
 				compatible = "nordic,nrf-nfct"; /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:537 */
 				reg = < 0xd6000 0x1000 >;       /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:538 */
 				interrupts = < 0xd6 0x1 >;      /* in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:539 */
-				status = "disabled";            /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:117 */
+				status = "disabled";            /* in zephyr\samples\bluetooth\peripheral_nus\app.overlay:119 */
 			};
 
 			/* node '/soc/peripheral@50000000/temp@d7000' defined in zephyr\dts\vendor\nordic\nrf54l_05_10_15.dtsi:543 */
